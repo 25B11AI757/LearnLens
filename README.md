@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LEARNLENS — Dark React MVP
 
 ## What is included
@@ -13,20 +14,24 @@
 
 ## Run frontend
 Requires Node.js 18+.
+
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
-Open http://localhost:5173. Click **Import sample CSV** in the data-source strip and choose `dataset/learnlens_sample_dataset.csv` (or the CSV downloaded separately).
+
+Open http://localhost:5173.
 
 ## Run optional API
 Requires Python 3.10+.
+
 ```bash
 cd backend
 pip install -r requirements.txt
 uvicorn main:app --reload --port 8000
 ```
+
 API docs: http://127.0.0.1:8000/docs
 
 The frontend currently uses CSV import in-browser; API endpoints are supplied as the next integration point and are not yet connected to the UI.
