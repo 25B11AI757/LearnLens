@@ -1,0 +1,1 @@
+import React from 'react';export default function Risk({level}){return <span className={'risk '+level.toLowerCase()}><i/>{level}</span>}
